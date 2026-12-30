@@ -1,0 +1,3 @@
+{
+ "iphone15_pro_max_lidar_openscan": "mesh has ~1.5k triangles (2–3 mm);\nno alignment gets below ~0.8 mm\nmedian error. Re-registered with\n--crop-margin 2 (ground removed)."
+}

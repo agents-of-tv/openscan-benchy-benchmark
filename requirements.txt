@@ -1,0 +1,10 @@
+trimesh
+open3d
+libigl
+scipy
+matplotlib
+fast_simplification
+rtree
+numpy
+pillow
+pyyaml
